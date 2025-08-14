@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="62" passed="61" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[City Cretaed]]>
+    </line>
+    <line>
+      <![CDATA[Equals methods done]]>
+    </line>
+    <line>
+      <![CDATA[Bollean methods done]]>
+    </line>
+    <line>
+      <![CDATA[Null methods done]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is Modified]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+    <line>
+      <![CDATA[Hay there!!]]>
+    </line>
+    <line>
+      <![CDATA[Come here]]>
+    </line>
+    <line>
+      <![CDATA[And]]>
+    </line>
+    <line>
+      <![CDATA[GO TO HELL]]>
+    </line>
+    <line>
+      <![CDATA[Hay there!!]]>
+    </line>
+    <line>
+      <![CDATA[Come here]]>
+    </line>
+    <line>
+      <![CDATA[And]]>
+    </line>
+    <line>
+      <![CDATA[GO TO HELL]]>
+    </line>
+    <line>
+      <![CDATA[Hay there!!]]>
+    </line>
+    <line>
+      <![CDATA[Come here]]>
+    </line>
+    <line>
+      <![CDATA[And]]>
+    </line>
+    <line>
+      <![CDATA[GO TO HELL]]>
+    </line>
+    <line>
+      <![CDATA[Owiasis logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Suhailis logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Ishfaqis logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Sahilis logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Vishalis logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hay there!!]]>
+    </line>
+    <line>
+      <![CDATA[Come here]]>
+    </line>
+    <line>
+      <![CDATA[And]]>
+    </line>
+    <line>
+      <![CDATA[GO TO HELL]]>
+    </line>
+    <line>
+      <![CDATA[Equals methods done]]>
+    </line>
+    <line>
+      <![CDATA[Bollean methods done]]>
+    </line>
+    <line>
+      <![CDATA[Null methods done]]>
+    </line>
+    <line>
+      <![CDATA[City is created]]>
+    </line>
+    <line>
+      <![CDATA[City is Modified]]>
+    </line>
+    <line>
+      <![CDATA[City is Deleted]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-07T21:30:56 IST" name="Default suite" finished-at="2025-08-07T21:31:47 IST" duration-ms="50904">
+    <groups>
+      <group name="reg">
+        <method signature="Demo1.test1()[pri:0, instance:demo.Demo1@3cd3e762]" name="test1" class="demo.Demo1"/>
+        <method signature="Demo1.test3()[pri:0, instance:demo.Demo1@3cd3e762]" name="test3" class="demo.Demo1"/>
+        <method signature="Demo2.test1()[pri:0, instance:demo.Demo2@1fa121e2]" name="test1" class="demo.Demo2"/>
+        <method signature="Demo2.test2()[pri:0, instance:demo.Demo2@1fa121e2]" name="test2" class="demo.Demo2"/>
+        <method signature="Demo3.test1()[pri:0, instance:demo.Demo3@4116aac9]" name="test1" class="demo.Demo3"/>
+        <method signature="Demo4.test2()[pri:0, instance:demo.Demo4@74e52ef6]" name="test2" class="demo.Demo4"/>
+      </group> <!-- reg -->
+      <group name="smoke">
+        <method signature="Demo1.test2()[pri:0, instance:demo.Demo1@3cd3e762]" name="test2" class="demo.Demo1"/>
+        <method signature="Demo3.test2()[pri:0, instance:demo.Demo3@4116aac9]" name="test2" class="demo.Demo3"/>
+        <method signature="Demo3.test3()[pri:0, instance:demo.Demo3@4116aac9]" name="test3" class="demo.Demo3"/>
+        <method signature="Demo4.test1()[pri:0, instance:demo.Demo4@74e52ef6]" name="test1" class="demo.Demo4"/>
+        <method signature="Demo4.test3()[pri:0, instance:demo.Demo4@74e52ef6]" name="test3" class="demo.Demo4"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-07T21:30:56 IST" name="Default test" finished-at="2025-08-07T21:31:47 IST" duration-ms="50904">
+      <class name="helper_Attributes.ThreadPollSize">
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:30:56 IST" name="create" finished-at="2025-08-07T21:31:09 IST" duration-ms="13673" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:30:56 IST" name="create" finished-at="2025-08-07T21:31:09 IST" duration-ms="13143" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:30:56 IST" name="create" finished-at="2025-08-07T21:31:15 IST" duration-ms="18773" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:30:56 IST" name="create" finished-at="2025-08-07T21:31:09 IST" duration-ms="13209" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:30:56 IST" name="create" finished-at="2025-08-07T21:31:13 IST" duration-ms="16832" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:31:09 IST" name="create" finished-at="2025-08-07T21:31:17 IST" duration-ms="7600" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:31:09 IST" name="create" finished-at="2025-08-07T21:31:17 IST" duration-ms="7638" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:31:09 IST" name="create" finished-at="2025-08-07T21:31:17 IST" duration-ms="7193" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:31:13 IST" name="create" finished-at="2025-08-07T21:31:17 IST" duration-ms="4732" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+        <test-method signature="create()[pri:0, instance:helper_Attributes.ThreadPollSize@477b4cdf]" started-at="2025-08-07T21:31:15 IST" name="create" finished-at="2025-08-07T21:31:19 IST" duration-ms="4697" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City Cretaed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create -->
+      </class> <!-- helper_Attributes.ThreadPollSize -->
+      <class name="opportunities.opportunityTest">
+        <test-method signature="crreateOppertunity()[pri:0, instance:opportunities.opportunityTest@6f03482]" started-at="2025-08-07T21:31:19 IST" name="crreateOppertunity" finished-at="2025-08-07T21:31:26 IST" duration-ms="6377" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [15c9bd8cc8d07197a75779447ba80527, findElement {value=img[title='Create Opportunity...'], using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50074}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50074/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 15c9bd8cc8d07197a75779447ba80527]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [15c9bd8cc8d07197a75779447ba80527, findElement {value=img[title='Create Opportunity...'], using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50074}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50074/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 15c9bd8cc8d07197a75779447ba80527
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy19.click(Unknown Source)
+at opportunities.opportunityTest.crreateOppertunity(opportunityTest.java:123)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- crreateOppertunity -->
+      </class> <!-- opportunities.opportunityTest -->
+      <class name="workingWithAssertions.WorkingWithHardAssertion">
+        <test-method signature="case1()[pri:0, instance:workingWithAssertions.WorkingWithHardAssertion@9d5509a]" started-at="2025-08-07T21:31:26 IST" name="case1" finished-at="2025-08-07T21:31:26 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Equals methods done]]>
+            </line>
+            <line>
+              <![CDATA[Bollean methods done]]>
+            </line>
+            <line>
+              <![CDATA[Null methods done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case1 -->
+      </class> <!-- workingWithAssertions.WorkingWithHardAssertion -->
+      <class name="helper_Attributes.Priority">
+        <test-method signature="creteCity()[pri:-1, instance:helper_Attributes.Priority@179ece50]" started-at="2025-08-07T21:31:26 IST" name="creteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- creteCity -->
+        <test-method signature="modifyCity()[pri:0, instance:helper_Attributes.Priority@179ece50]" started-at="2025-08-07T21:31:26 IST" name="modifyCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Modified]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyCity -->
+        <test-method signature="deleteCity()[pri:1, instance:helper_Attributes.Priority@179ece50]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+      </class> <!-- helper_Attributes.Priority -->
+      <class name="helper_Attributes.InvocationCout">
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="createCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.InvocationCout@3b0090a4]" started-at="2025-08-07T21:31:26 IST" name="deleteCity" finished-at="2025-08-07T21:31:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+      </class> <!-- helper_Attributes.InvocationCout -->
+      <class name="demo.Demo1">
+        <test-method signature="test1()[pri:0, instance:demo.Demo1@3cd3e762]" started-at="2025-08-07T21:31:26 IST" name="test1" finished-at="2025-08-07T21:31:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hay there!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="test2()[pri:0, instance:demo.Demo1@3cd3e762]" started-at="2025-08-07T21:31:26 IST" name="test2" finished-at="2025-08-07T21:31:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Come here]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:0, instance:demo.Demo1@3cd3e762]" started-at="2025-08-07T21:31:26 IST" name="test3" finished-at="2025-08-07T21:31:26 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[And]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test4()[pri:0, instance:demo.Demo1@3cd3e762]" started-at="2025-08-07T21:31:26 IST" name="test4" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[GO TO HELL]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+      </class> <!-- demo.Demo1 -->
+      <class name="demo.Demo2">
+        <test-method signature="test1()[pri:0, instance:demo.Demo2@1fa121e2]" started-at="2025-08-07T21:31:26 IST" name="test1" finished-at="2025-08-07T21:31:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hay there!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="test2()[pri:0, instance:demo.Demo2@1fa121e2]" started-at="2025-08-07T21:31:26 IST" name="test2" finished-at="2025-08-07T21:31:26 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Come here]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:0, instance:demo.Demo2@1fa121e2]" started-at="2025-08-07T21:31:26 IST" name="test3" finished-at="2025-08-07T21:31:26 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[And]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test4()[pri:0, instance:demo.Demo2@1fa121e2]" started-at="2025-08-07T21:31:26 IST" name="test4" finished-at="2025-08-07T21:31:26 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[GO TO HELL]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+      </class> <!-- demo.Demo2 -->
+      <class name="twoDarray.Program1">
+        <test-method signature="logInToFB(java.lang.String,java.lang.String)[pri:0, instance:twoDarray.Program1@62ddbd7e]" started-at="2025-08-07T21:31:26 IST" name="logInToFB" data-provider="create2DArray" finished-at="2025-08-07T21:31:29 IST" duration-ms="2984" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Owias]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Thakur]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Owiasis logged in successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logInToFB -->
+        <test-method signature="logInToFB(java.lang.String,java.lang.String)[pri:0, instance:twoDarray.Program1@62ddbd7e]" started-at="2025-08-07T21:31:29 IST" name="logInToFB" data-provider="create2DArray" finished-at="2025-08-07T21:31:32 IST" duration-ms="2871" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Suhail]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Malik]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Suhailis logged in successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logInToFB -->
+        <test-method signature="logInToFB(java.lang.String,java.lang.String)[pri:0, instance:twoDarray.Program1@62ddbd7e]" started-at="2025-08-07T21:31:32 IST" name="logInToFB" data-provider="create2DArray" finished-at="2025-08-07T21:31:35 IST" duration-ms="2785" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ishfaq]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Ahmad]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Ishfaqis logged in successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logInToFB -->
+        <test-method signature="logInToFB(java.lang.String,java.lang.String)[pri:0, instance:twoDarray.Program1@62ddbd7e]" started-at="2025-08-07T21:31:35 IST" name="logInToFB" data-provider="create2DArray" finished-at="2025-08-07T21:31:38 IST" duration-ms="2717" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sahil]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sharma]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Sahilis logged in successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logInToFB -->
+        <test-method signature="logInToFB(java.lang.String,java.lang.String)[pri:0, instance:twoDarray.Program1@62ddbd7e]" started-at="2025-08-07T21:31:38 IST" name="logInToFB" data-provider="create2DArray" finished-at="2025-08-07T21:31:41 IST" duration-ms="2971" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Vishal]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sharma]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Vishalis logged in successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logInToFB -->
+      </class> <!-- twoDarray.Program1 -->
+      <class name="demo.Demo3">
+        <test-method signature="test1()[pri:0, instance:demo.Demo3@4116aac9]" started-at="2025-08-07T21:31:26 IST" name="test1" finished-at="2025-08-07T21:31:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hay there!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="test2()[pri:0, instance:demo.Demo3@4116aac9]" started-at="2025-08-07T21:31:26 IST" name="test2" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Come here]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:0, instance:demo.Demo3@4116aac9]" started-at="2025-08-07T21:31:26 IST" name="test3" finished-at="2025-08-07T21:31:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[And]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test4()[pri:0, instance:demo.Demo3@4116aac9]" started-at="2025-08-07T21:31:26 IST" name="test4" finished-at="2025-08-07T21:31:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[GO TO HELL]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+      </class> <!-- demo.Demo3 -->
+      <class name="repo_gen.Facebook">
+        <test-method signature="adRep()[pri:0, instance:repo_gen.Facebook@7eac9008]" started-at="2025-08-07T21:31:26 IST" name="adRep" finished-at="2025-08-07T21:31:26 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adRep -->
+      </class> <!-- repo_gen.Facebook -->
+      <class name="demo.Demo4">
+        <test-method signature="test1()[pri:0, instance:demo.Demo4@74e52ef6]" started-at="2025-08-07T21:31:41 IST" name="test1" finished-at="2025-08-07T21:31:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hay there!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="test2()[pri:0, instance:demo.Demo4@74e52ef6]" started-at="2025-08-07T21:31:41 IST" name="test2" finished-at="2025-08-07T21:31:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Come here]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:0, instance:demo.Demo4@74e52ef6]" started-at="2025-08-07T21:31:41 IST" name="test3" finished-at="2025-08-07T21:31:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[And]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test4()[pri:0, instance:demo.Demo4@74e52ef6]" started-at="2025-08-07T21:31:41 IST" name="test4" finished-at="2025-08-07T21:31:41 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[GO TO HELL]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+      </class> <!-- demo.Demo4 -->
+      <class name="workingWithAssertions.WorkingWithSoftAssertion">
+        <test-method signature="case1()[pri:0, instance:workingWithAssertions.WorkingWithSoftAssertion@6ed3ccb2]" started-at="2025-08-07T21:31:41 IST" name="case1" finished-at="2025-08-07T21:31:41 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Equals methods done]]>
+            </line>
+            <line>
+              <![CDATA[Bollean methods done]]>
+            </line>
+            <line>
+              <![CDATA[Null methods done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case1 -->
+      </class> <!-- workingWithAssertions.WorkingWithSoftAssertion -->
+      <class name="baseClassUtility.BaseClass">
+        <test-method is-config="true" signature="repConfig()[pri:0, instance:baseClassUtility.BaseClass@3d34d211]" started-at="2025-08-07T21:30:56 IST" name="repConfig" finished-at="2025-08-07T21:30:56 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- repConfig -->
+        <test-method is-config="true" signature="preCon()[pri:0, instance:baseClassUtility.BaseClass@3d34d211]" started-at="2025-08-07T21:30:56 IST" name="preCon" finished-at="2025-08-07T21:30:56 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCon -->
+        <test-method is-config="true" signature="postCon()[pri:0, instance:baseClassUtility.BaseClass@3d34d211]" started-at="2025-08-07T21:31:47 IST" name="postCon" finished-at="2025-08-07T21:31:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCon -->
+        <test-method is-config="true" signature="repBackup()[pri:0, instance:baseClassUtility.BaseClass@3d34d211]" started-at="2025-08-07T21:31:47 IST" name="repBackup" finished-at="2025-08-07T21:31:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- repBackup -->
+      </class> <!-- baseClassUtility.BaseClass -->
+      <class name="helper_Attributes.DependsOnMethods">
+        <test-method signature="createCity()[pri:0, instance:helper_Attributes.DependsOnMethods@43c1b556]" started-at="2025-08-07T21:31:41 IST" name="createCity" finished-at="2025-08-07T21:31:41 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is created]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCity -->
+        <test-method signature="modifyCity()[pri:0, instance:helper_Attributes.DependsOnMethods@43c1b556]" started-at="2025-08-07T21:31:41 IST" name="modifyCity" finished-at="2025-08-07T21:31:41 IST" depends-on-methods="helper_Attributes.DependsOnMethods.createCity" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Modified]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyCity -->
+        <test-method signature="deleteCity()[pri:0, instance:helper_Attributes.DependsOnMethods@43c1b556]" started-at="2025-08-07T21:31:41 IST" name="deleteCity" finished-at="2025-08-07T21:31:41 IST" depends-on-methods="helper_Attributes.DependsOnMethods.modifyCity" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[City is Deleted]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCity -->
+      </class> <!-- helper_Attributes.DependsOnMethods -->
+      <class name="helper_Attributes.Facebook">
+        <test-method signature="logInToFacebook()[pri:0, instance:helper_Attributes.Facebook@587e5365]" started-at="2025-08-07T21:31:41 IST" name="logInToFacebook" finished-at="2025-08-07T21:31:47 IST" duration-ms="5815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logInToFacebook -->
+      </class> <!-- helper_Attributes.Facebook -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
